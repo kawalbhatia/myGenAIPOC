@@ -1,0 +1,55 @@
+*************************Bug Summary*************************
+Bug ID: 186
+Title: Unable to click on vehicle details
+State: New
+Priority: 1
+Parent Feature/Epic: Submit Interest for a Used Vehicle and Validate in Sales Portal
+-------------------------------------------------
+Bug ID: 187
+Title: Vehicle price currency is not displaying correctly
+State: New
+Priority: 2
+Parent Feature/Epic: Submit Interest for a Used Vehicle and Validate in Sales Portal
+-------------------------------------------------
+Bug ID: 188
+Title: Vehicle promo tag is not visible on vehicle details card test
+State: New
+Priority: 4
+Parent Feature/Epic: Submit Interest for a Used Vehicle and Validate in Sales Portal
+-------------------------------------------------
+Bug ID: 191
+Title: Promotion details on promo page is showing incorrect name
+State: Done
+Priority: 2
+Parent Feature/Epic: Display Seasonal Promotion Banner for Selling Vehicles
+-------------------------------------------------
+Bug ID: 192
+Title: Promo banner text overlaps with the CTA
+State: New
+Priority: 2
+Parent Feature/Epic: Display Seasonal Promotion Banner for Selling Vehicles
+-------------------------------------------------
+
+📊 LLM-Generated Bug Analytics
+🕒 Generated On: 2025-06-30T18:45:14.170261400
+
+### Insights:
+1. **Trends:**
+   - The majority of the reported bugs are related to displaying vehicle details and promotions.
+   - Bugs 186, 187, and 188 are all related to issues with vehicle details, indicating a potential common source of the problem.
+   - Bug 191 has been resolved, showing progress in bug fixing.
+  
+2. **Blockers:**
+   - Bug 186, with a priority of 1, seems to be a critical issue as users are unable to click on vehicle details, impacting user experience and potentially hindering sales.
+   - Bug 188, though with a lower priority, could also impact user engagement if the promo tag is not visible on the vehicle details card.
+
+3. **Priority Focus Areas:**
+   - Resolving Bug 186 should be the top priority to ensure users can interact with vehicle details seamlessly.
+   - Bug 187 should be addressed next to ensure accurate display of vehicle price currency.
+   - Investigating Bug 188 is important to maintain visibility of promo tags for vehicles, even though it has a lower priority.
+   - Bug 192, though new, should be monitored closely to prevent any overlap issues with promo banners affecting user interactions.
+
+4. **Overall Recommendations:**
+   - Conduct a thorough investigation into the common parent issue "Submit Interest for a Used Vehicle and Validate in Sales Portal" to address related bugs efficiently.
+   - Ensure proper testing procedures are in place to catch issues related to vehicle details and promotions before they impact user experience.
+   - Collaborate with the development team to prioritize and resolve critical bugs promptly to maintain a smooth user experience on the platform.
